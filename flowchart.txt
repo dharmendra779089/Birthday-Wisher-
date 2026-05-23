@@ -1,0 +1,71 @@
+┌────────────────────────┐
+       │      Start Script      │
+       └───────────┬────────────┘
+                   │
+                   ▼
+       ┌────────────────────────┐
+       │  Import Libraries &    │
+       │  Get Current Date Tuple│
+       └───────────┬────────────┘
+                   │
+                   ▼
+       ┌────────────────────────┐
+       │   Read birthdays.csv   │
+       │   via Pandas Library   │
+       └───────────┬────────────┘
+                   │
+                   ▼
+       ┌────────────────────────┐
+       │ Build Birthday Dict:   │
+       │ Key = (month, day)     │
+       └───────────┬────────────┘
+                   │
+                   ▼
+         /───────────────────\
+        < Is today_tuple a key >
+         \  in birthday_dict?  /
+         /───────────────────\
+             /           \
+     Yes    /             \    No
+           /               \
+          ▼                 ▼
+┌──────────────────┐   ┌──────────────────┐
+│Fetch person info │   │ Exit Script      │
+│(name & email)    │   │ (No birthdays)   │
+└─────────┬────────┘   └──────────────────┘
+          │
+          ▼
+┌──────────────────┐
+│Pick Random Letter│
+│Template (1 to 3) │
+└─────────┬────────┘
+          │
+          ▼
+┌──────────────────┐
+│Read Template &   │
+│Replace [NAME]    │
+└─────────┬────────┘
+          │
+          ▼
+┌──────────────────┐
+│Connect to Gmail  │
+│SMTP with TLS     │
+└─────────┬────────┘
+          │
+          ▼
+┌──────────────────┐
+│Login with        │
+│User Credentials  │
+└─────────┬────────┘
+          │
+          ▼
+┌──────────────────┐
+│Send Customized   │
+│Birthday Email    │
+└─────────┬────────┘
+          │
+          ▼
+┌──────────────────┐
+│Close Connection  │
+│  & End Script    │
+└──────────────────┘
